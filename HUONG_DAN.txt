@@ -1,0 +1,29 @@
+LITTLE BREAK V1.0.2 – iPhone Free Prototype Edition
+Developed by Ha Thi Minh Trang
+
+A. MỞ THỬ TRÊN WINDOWS
+Giải nén ZIP. Mở index.html bằng Chrome hoặc Edge. Bản HTML chạy ngay, không cần cài Python.
+
+B. ĐƯA LÊN IPHONE (MIỄN PHÍ)
+1. Trên Windows, đăng nhập hoặc tạo tài khoản GitHub miễn phí: https://github.com/
+2. Tạo kho mới (New repository), tên little-break, chọn Public. Không đưa dữ liệu riêng tư vào kho.
+3. Trong kho, chọn Add file > Upload files. Tải 5 tệp index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png lên thư mục gốc. Commit changes.
+4. Settings > Pages > Build and deployment > Source: Deploy from a branch > main > /(root) > Save.
+5. Khi Pages báo địa chỉ đã được xuất bản, mở địa chỉ HTTPS đó bằng Safari trên iPhone.
+6. Safari > Chia sẻ > Thêm vào MH chính (Add to Home Screen); bật Open as Web App nếu có > Add. Mở biểu tượng Little Break.
+7. Mở online ít nhất một lần và chờ dòng "Đã chuẩn bị bộ nhớ ngoại tuyến". Thử bật chế độ máy bay rồi mở lại. Bộ nhớ web có thể bị iOS xóa; không đảm bảo giữ dữ liệu vĩnh viễn.
+Hướng dẫn chính thức: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+https://support.apple.com/guide/iphone/bookmark-a-website-iph42ab2f3a7/ios
+GitHub Pages miễn phí dùng kho công khai. Chỉ mã nguồn công khai, cài đặt và lịch sử lưu cục bộ trong trình duyệt, không gửi lên GitHub. Chưa có đường dẫn Pages riêng được triển khai.
+
+C. KIỂM THỬ
+- Mở app, kiểm tra mặc định 90/20; thử chọn 120/30 và lưu.
+- Bấm Thử nhanh (2 phút/1 phút), Bắt đầu. Chờ 10 giây, quan sát bộ đếm.
+- Rời app khoảng 10 giây, quay lại: thời gian rời app không được cộng vào thời gian sử dụng.
+- Để app mở đủ 2 phút: màn hình nghỉ hiển thị. Tắt màn hình 1 phút rồi mở lại, kiểm tra phiên mới.
+- Tạm tắt > xác nhận; bộ đếm dừng. Bật lại, kiểm tra tiến độ được giữ.
+- Thoát thử nhanh: cài đặt và số liệu thông thường được giữ; phiên thường đang chạy sẽ được tạm dừng khi chuyển sang thử nhanh.
+- Mở lại app; thử ngoại tuyến sau khi bộ nhớ được chuẩn bị.
+
+D. GIỚI HẠN
+Đây là bản mô phỏng web, không phải app native, không có Screen Time API, không khóa ứng dụng khác, không phát cảnh báo nền. Thời gian mở Little Break là số liệu mô phỏng; rời app không chứng minh ngừng sử dụng điện thoại. Nghỉ tự nhiên chỉ mô phỏng từ khoảng vắng mặt đã ghi nhận. Giờ nghỉ được cập nhật theo đồng hồ thiết bị khi quay lại, không phải tiến trình chạy nền. Đồng hồ hệ thống thay đổi có thể ảnh hưởng số liệu. Không có hồ sơ trẻ em hay khóa phụ huynh. Không có đồng bộ với V1.0.1. Chưa kiểm thử iPhone thật. Bộ đếm đã kiểm thử logic với Node.js; kiểm tra cú pháp JavaScript đã đạt. Môi trường chặn mở localhost và file trong Chromium nên chưa kiểm thử tương tác/ngoại tuyến thực tế.
